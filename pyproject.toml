@@ -6,7 +6,7 @@ authors = ["yanbaru1331 <s24012@g.metro-cit.ac.jp>"]
 readme = "README.md"
 
 [tool.poetry.dependencies]
-python = "^3.9"
+python = "^3.10"
 discord = "^2.3.2"
 
 
